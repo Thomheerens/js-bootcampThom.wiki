@@ -27,6 +27,8 @@ ECMAScript 2019
 
 Dit zijn alle termen die refereren naar een standard, dat heet ECMAScript (ES).
 
+***
+
 h3. Why does language matter?
 
 At first there were only numbers, like 0s and 1s. But it is much easier to mark it down with words.
