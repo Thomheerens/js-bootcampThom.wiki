@@ -70,3 +70,5 @@ console.log(total);
 
 You can see that much complicated code, is in real life much easier then it looks.
 
+***
+
