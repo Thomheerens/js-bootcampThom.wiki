@@ -63,3 +63,5 @@ while (count <= 10) {
 }
 console.log(total);
 // → 55</code></pre>
+
+You can see that much complicated code, is in real life much easier then it looks.
