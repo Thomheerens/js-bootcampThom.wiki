@@ -24,3 +24,11 @@ ECMAScript 2018
 ECMAScript 2019
 
 Dit zijn alle termen die refereren naar een standard, dat heet ECMAScript (ES).
+
+<pre><code>function factorial(n) {
+  if (n == 0) {
+    return 1;
+  } else {
+    return factorial(n - 1) * n;
+  }
+}</code></pre>
