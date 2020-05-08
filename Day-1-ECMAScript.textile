@@ -53,3 +53,13 @@ When you add more words to it, it is gonna look like this:
  Continue at [loop].
 [end]
  Output “total”.</code></pre>
+
+And eventually you want to translate it to JavaScript code to work:
+
+<pre><code>let total = 0, count = 1;
+while (count <= 10) {
+  total += count;
+  count += 1;
+}
+console.log(total);
+// → 55</code></pre>
