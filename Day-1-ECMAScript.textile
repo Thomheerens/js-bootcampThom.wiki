@@ -25,10 +25,31 @@ ECMAScript 2019
 
 Dit zijn alle termen die refereren naar een standard, dat heet ECMAScript (ES).
 
-<pre><code>function factorial(n) {
-  if (n == 0) {
-    return 1;
-  } else {
-    return factorial(n - 1) * n;
-  }
-}</code></pre>
+h3. Why does language matter?
+
+At first there were only numbers, like 0s and 1s. But it is much easier to mark it down with words.
+For example, this was the code with numbers:
+
+<pre><code>00110001 00000000 00000000
+00110001 00000001 00000001
+00110011 00000001 00000010
+01010001 00001011 00000010
+00100010 00000010 00001000
+01000011 00000001 00000000
+01000001 00000001 00000001
+00010000 00000010 00000000
+01100010 00000000 00000000</code></pre>
+
+When you add more words to it, it is gonna look like this:
+
+<pre><code> Set “total” to 0.
+ Set “count” to 1.
+[loop]
+ Set “compare” to “count”.
+ Subtract 11 from “compare”.
+ If “compare” is zero, continue at [end].
+ Add “count” to “total”.
+ Add 1 to “count”.
+ Continue at [loop].
+[end]
+ Output “total”.</code></pre>
